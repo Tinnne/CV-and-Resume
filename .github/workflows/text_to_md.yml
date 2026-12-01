@@ -1,0 +1,29 @@
+name: Update README from cv.tex
+
+on:
+  push:
+    paths:
+      - "cv.tex"
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Pandoc
+        run: sudo apt-get update && sudo apt-get install -y pandoc
+
+      - name: Convert cv.tex to README.md
+        run: pandoc cv.tex -f latex -t gfm -o README.md
+
+      - name: Commit updated README.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet || git commit -m "chore: sync README.md from cv.tex"
+          git push
