@@ -10,113 +10,94 @@ Jakarta, Indonesia  <austinkane.work@gmail.com>
 
 # Summary
 
-Data Science undergraduate at Bina Nusantara University (GPA 3.81/4.00)
-with strong foundations in machine learning, deep learning, and data
-visualization. Experienced in leading teams through HR and
-organizational roles at BNCC while completing hands-on projects in
-recommender systems, sentiment analysis, and deep learning. Seeking
-internship opportunities to apply technical expertise and leadership
-skills in solving real-world data challenges.
+Data Science undergraduate at BINUS University (GPA 3.81/4.00) and Data
+Analytics & Development (IT DAD) intern at PT BCA Finance, targeting
+entry-level Machine Learning Engineer, AI Engineer, and Applied Data
+Scientist roles. Experienced in building high-throughput Python data
+pipelines, reproducible ML evaluation benchmarks, and self-hosted
+data/compute infrastructure.
 
 # Education
 
-**Bina Nusantara (BINUS) University** Jakarta, Indonesa  
+**Bina Nusantara (BINUS) University** Jakarta, Indonesia  
 *Bachelor of Science in Data Science (GPA: 3.81/4.00)* *Expected 2027*
-
-- HRD Manager, Bina Nusantara Computer Club (BNCC)
-
-- Member, Data Science Club (DSC)
 
 - Relevant Coursework: Artificial Intelligence, Machine Learning, Deep
   Learning, Text Mining, Prescriptive Data Science, and Data Security.
-
-- Thesis: Meta-Learning Metrics (PAD, PVI, and DCM) as a Pre-Training
-  Indicator for NLP Classification Models.
-
-**SMAK IPEKA Grand Wisata** Bekasi, Indonesia  
-*Natural Science and Mathematics (Score: 97/100)* *June 2023*
-
-- Participant, National Science Olympiad in Chemistry (OSN) - Indonesia
-  2021
-
-- Committee, Yearbook Production
-
-- Committee, ArtSteps (Art Exhibition)
 
 # Experience
 
 **PT BCA Finance** Jakarta, Indonesia  
 *Data Analytics & Development (IT DAD) Intern* *Feb 2026 – Jan 2027*
 
-- Item 1
+- Optimized an automated vehicle-name matching pipeline by replacing
+  per-record LLM calls with vectorized Pandas and Polars operations,
+  lifting throughput from 2 seconds/record to 300 records/sec (600x
+  speedup) while eliminating per-record API inference costs.
 
-- Item 2
+- Engineered automated web scraping and ingestion pipelines across
+  Instagram, Google Maps reviews, and Google Play Store to track
+  real-time customer sentiment.
 
-- Item 3
+- Architected the migration from flat reporting tables to star schemas
+  across the data warehouse and Power BI, adding monitoring tables for
+  data-freshness tracking and failed-job alerting.
+
+- Piloted enterprise data governance, lineage tracking, master semantic
+  models, and REST-embedded analytics with row-level security; authored
+  a unified data warehouse proposal with Apache Airflow orchestration.
 
 # Projects
 
-**Meta-Learning Metrics as NLP Classification Performance Indicator**
-Python  
-*Bachelor Thesis* *Jan 2026 – Present*
+**Text Classification Performance Predictor via Data Complexity
+Meta-Metrics** Python, PyTorch, scikit-learn  
+*Undergraduate Thesis (Writing Stage)* *Jan 2026 – Present*
 
-- $`\alpha`$<!-- -->7
+- Developing a meta-learning predictor that estimates text
+  classification performance prior to training using dataset complexity
+  and separability metrics (Pointwise V-Information, Proxy A-Distance,
+  Data Complexity Measures, PYMFE).
+
+- Engineered an end-to-end Python evaluation pipeline benchmarking
+  Linear SVM, Random Forest, XGBoost, and BiLSTM classifiers across 15
+  text datasets.
+
+**lakehouse-atelier** Python, PostgreSQL, MinIO, Apache Iceberg,
+DuckDB  
+*Personal Data & ML Platform (Active Build)* *Ongoing*
+
+- Architected a local lakehouse stack integrating PostgreSQL, MinIO,
+  Apache Iceberg (via Lakekeeper), and DuckDB; built a synthetic event
+  pipeline with dbt-duckdb medallion models and a Dockerized FastAPI ETA
+  prediction service in progress.
 
 **Self-Hosted Homelab Infrastructure** Proxmox VE, Linux, Docker,
 Tailscale  
-*Personal Infrastructure Project* *Oct 2026 – Present*
+*Personal Infrastructure* *Oct 2026 – Present*
 
-- Provisioned and administered a virtualized Proxmox VE server running
-  isolated Linux VMs and LXC containers with Uptime Kuma service
-  monitoring, Cloudflare DNS routing, and a private Tailscale subnet
-  router.
+- Administered a virtualized Proxmox VE server running isolated Linux
+  VMs and LXC containers with Uptime Kuma monitoring, Cloudflare DNS
+  routing, and a private Tailscale subnet router.
 
 # Leadership & Activities
 
 **Bina Nusantara Computer Club (BNCC)** Jakarta, Indonesia  
-*Human Resources Development Manager* *October 2024 - September 2025*
+*Human Resources Development Manager* *Oct 2024 – Sep 2025*
 
-- Managed HRD operations for 100+ staff and 200+ activists, covering
-  recruitment, training, and talent development.
+- Directed HRD operations for 100+ staff and 200+ activists while
+  leading a team of 4 staff and 14 activists; streamlined internal
+  workflows and analyzed member engagement data to improve retention.
 
-- Led 4 HRD staff and 14 HRD activists to deliver 20+ internal events,
-  including soft/hard skill trainings, motivation sessions, and team
-  bonding.
-
-- Improved HRD workflows by redesigning templates and introducing new
-  internal systems, increasing productivity and ease of use across BNCC
-  operations.
-
-- Analyzed attendance, engagement, and training feedback data in Google
-  Sheets/Excel to identify at-risk members, support retention efforts,
-  and evaluate program effectiveness.
-
-- Fostered engagement and motivation through mentoring and internal
-  development initiatives; also contributed as MC and trainer for
-  several BNCC events.
-
-**BNCC CSR 2024** Jakarta, Indonesia  
-*Design and Documentation Vice Coordinator* *June 2024 - October 2024*
-
-- Led the BNCC CSR design team in producing visual materials for BNCC
-  CSR
-
-- Ensured timely delivery of designs for social campaigns, event
-  promotions, and post-event reports
-
-- Documented the event through photography and video coverage,
-  delivering assets for internal and external publication
-
-# Certifications
-
-- Kumon Mathematics Completer
-
-- Kumon English Completer
+- Served as Design and Documentation Vice Coordinator for BNCC CSR 2024,
+  leading event media production.
 
 # Technical Skills
 
-**Programming Languages:** Python, R, SQL  
-**Machine Learning:** pandas, polars, scikit-learn, XGBoost, PyTorch  
-**BI Tools:** PowerBI, Google Data Studio (Looker Studio)  
-**Languages:** Indonesia (Native), English (Proffesional) **CI/CD:**
-Github Actions, Pre-Commit Hooks
+**Programming & Querying:** Python, SQL (PostgreSQL, DuckDB), R  
+**Machine Learning & Data:** PyTorch, scikit-learn, XGBoost, LightGBM,
+Pandas, Polars  
+**Data Platforms & BI:** Apache Iceberg, MinIO, Power BI, Looker
+Studio  
+**Engineering & CI/CD:** Docker, FastAPI, Git, GitHub Actions,
+Pre-Commit Hooks, Linux  
+**Languages:** Indonesian (Native), English (Professional)
