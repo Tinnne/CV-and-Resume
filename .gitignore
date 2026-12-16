@@ -13,3 +13,5 @@
 *.nav
 *.snm
 *.vrb
+.DS_store
+latex_build/*

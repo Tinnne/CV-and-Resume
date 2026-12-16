@@ -1,0 +1,97 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=0.58in]{geometry}
+\usepackage{lmodern}
+\usepackage[hidelinks]{hyperref}
+
+% ATS Requirement
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% Clean the page
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Sections and Bullet Points
+\usepackage{titlesec}
+\usepackage{enumitem}
+
+% Style \section to be uppercase, bold, with a horizontal line underneath
+\titleformat{\section}{\bfseries\large\uppercase}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{2pt}
+
+% Make bullet lists compact with standard solid dots
+\setlist[itemize]{nosep, leftmargin=1.5em, label=\textbullet}
+
+% Custom 4-argument header for Education, Experience, and Projects
+% #1 = Organization/Project | #2 = Location/Tech Stack
+% #3 = Role/Subtitle        | #4 = Date Range
+\newcommand{\cvEntry}[4]{
+  \vspace{3.5pt}
+  \textbf{#1} \hfill #2 \\
+  \textit{#3} \hfill \textit{#4}
+}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE \textbf{Austin Kane}} \\[4pt]
+  Jakarta, Indonesia \textbar\
+  \href{mailto:austinkane.work@gmail.com}{austinkane.work@gmail.com} \textbar\
+  \href{https://austinkane.dev}{austinkane.dev} \textbar\
+  \href{https://linkedin.com/in/tinnne}{linkedin.com/in/tinnne} \textbar\
+  \href{https://github.com/tinnne}{github.com/tinnne}
+\end{center}
+
+\section{Summary}
+\vspace{3pt}
+Data Science undergraduate at BINUS University (GPA 3.81/4.00) and Data Analytics \& Development (IT DAD) intern at PT BCA Finance, targeting entry-level Machine Learning Engineer, AI Engineer, and Applied Data Scientist roles. Experienced in building high-throughput Python data pipelines, reproducible ML evaluation benchmarks, and self-hosted data/compute infrastructure.
+
+\section{Education}
+\cvEntry{Bina Nusantara (BINUS) University}{Jakarta, Indonesia}{Bachelor of Science in Data Science (GPA: 3.81/4.00)}{Expected 2027}
+\begin{itemize}
+  \item Relevant Coursework: Artificial Intelligence, Machine Learning, Deep Learning, Text Mining, Prescriptive Data Science, and Data Security.
+\end{itemize}
+
+\section{Experience}
+\cvEntry{PT BCA Finance}{Jakarta, Indonesia}{Data Analytics \& Development (IT DAD) Intern}{Feb 2026 -- Jan 2027}
+\begin{itemize}
+  \item Optimized an automated vehicle-name matching pipeline by replacing per-record LLM calls with vectorized Pandas and Polars operations, lifting throughput from 2 seconds/record to 300 records/sec (600x speedup) while eliminating per-record API inference costs.
+  \item Engineered automated web scraping and ingestion pipelines across Instagram, Google Maps reviews, and Google Play Store to track real-time customer sentiment.
+  \item Architected the migration from flat reporting tables to star schemas across the data warehouse and Power BI, adding monitoring tables for data-freshness tracking and failed-job alerting.
+  \item Piloted enterprise data governance, lineage tracking, master semantic models, and REST-embedded analytics with row-level security; authored a unified data warehouse proposal with Apache Airflow orchestration.
+\end{itemize}
+
+\section{Projects}
+\cvEntry{Text Classification Performance Predictor via Data Complexity Meta-Metrics}{Python, PyTorch, scikit-learn}{Undergraduate Thesis (Writing Stage)}{Jan 2026 -- Present}
+\begin{itemize}
+  \item Developing a meta-learning predictor that estimates text classification performance prior to training using dataset complexity and separability metrics (Pointwise V-Information, Proxy A-Distance, Data Complexity Measures, PYMFE).
+  \item Engineered an end-to-end Python evaluation pipeline benchmarking Linear SVM, Random Forest, XGBoost, and BiLSTM classifiers across 15 text datasets.
+\end{itemize}
+
+\cvEntry{lakehouse-atelier}{Python, PostgreSQL, MinIO, Apache Iceberg, DuckDB}{Personal Data \& ML Platform (Active Build)}{Ongoing}
+\begin{itemize}
+  \item Architected a local lakehouse stack integrating PostgreSQL, MinIO, Apache Iceberg (via Lakekeeper), and DuckDB; built a synthetic event pipeline with dbt-duckdb medallion models and a Dockerized FastAPI ETA prediction service in progress.
+\end{itemize}
+
+\cvEntry{Self-Hosted Homelab Infrastructure}{Proxmox VE, Linux, Docker, Tailscale}{Personal Infrastructure}{Oct 2026 -- Present}
+\begin{itemize}
+  \item Administered a virtualized Proxmox VE server running isolated Linux VMs and LXC containers with Uptime Kuma monitoring, Cloudflare DNS routing, and a private Tailscale subnet router.
+\end{itemize}
+
+\section{Leadership \& Activities}
+\cvEntry{Bina Nusantara Computer Club (BNCC)}{Jakarta, Indonesia}{Human Resources Development Manager}{Oct 2024 -- Sep 2025}
+\begin{itemize}
+  \item Directed HRD operations for 100+ staff and 200+ activists while leading a team of 4 staff and 14 activists; streamlined internal workflows and analyzed member engagement data to improve retention.
+  \item Served as Design and Documentation Vice Coordinator for BNCC CSR 2024, leading event media production.
+\end{itemize}
+
+\section{Technical Skills}
+\vspace{3pt}
+\textbf{Programming \& Querying:} Python, SQL (PostgreSQL, DuckDB), R \\
+\textbf{Machine Learning \& Data:} PyTorch, scikit-learn, XGBoost, LightGBM, Pandas, Polars \\
+\textbf{Data Platforms \& BI:} Apache Iceberg, MinIO, Power BI, Looker Studio \\
+\textbf{Engineering \& CI/CD:} Docker, FastAPI, Git, GitHub Actions, Pre-Commit Hooks, Linux \\
+\textbf{Languages:} Indonesian (Native), English (Professional)
+
+\end{document}
