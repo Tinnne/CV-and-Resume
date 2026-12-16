@@ -62,7 +62,7 @@ Meta-Metrics** Python, PyTorch, scikit-learn
   Linear SVM, Random Forest, XGBoost, and BiLSTM classifiers across 15
   text datasets.
 
-**lakehouse-atelier** Python, PostgreSQL, MinIO, Apache Iceberg,
+**Lakehouse Atelier** Python, PostgreSQL, MinIO, Apache Iceberg,
 DuckDB  
 *Personal Data & ML Platform (Active Build)* *Ongoing*
 
