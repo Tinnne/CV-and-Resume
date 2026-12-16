@@ -49,8 +49,8 @@ data/compute infrastructure.
 
 # Projects
 
-**Text Classification Performance Predictor via Data Complexity
-Meta-Metrics** Python, PyTorch, scikit-learn  
+**Text-Classification Performance Predictor Based on Data-Complexity and
+Separability Meta-Metrics** Python, PyTorch, scikit-learn  
 *Undergraduate Thesis (Writing Stage)* *Jan 2026 – Present*
 
 - Developing a meta-learning predictor that estimates text
@@ -68,8 +68,8 @@ DuckDB
 
 - Architected a local lakehouse stack integrating PostgreSQL, MinIO,
   Apache Iceberg (via Lakekeeper), and DuckDB; built a synthetic event
-  pipeline with dbt-duckdb medallion models and a Dockerized FastAPI ETA
-  prediction service in progress.
+  pipeline with dbt-duckdb medallion models; an ETA prediction service
+  via FastAPI is planned next.
 
 **Self-Hosted Homelab Infrastructure** Proxmox VE, Linux, Docker,
 Tailscale  
