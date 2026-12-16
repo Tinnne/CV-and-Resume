@@ -1,0 +1,178 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=0.58in]{geometry}
+\usepackage{lmodern}
+\usepackage[hidelinks]{hyperref}
+
+% ATS Requirement
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+% Clean the page
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Sections and Bullet Points
+\usepackage{titlesec}
+\usepackage{enumitem}
+
+% Style \section to be uppercase, bold, with a horizontal line underneath
+\titleformat{\section}{\bfseries\large\uppercase}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{8pt}{2pt}
+
+% Make bullet lists compact with standard solid dots
+\setlist[itemize]{nosep, leftmargin=1.5em, label=\textbullet}
+
+% Custom 4-argument header for Education, Experience, and Projects
+% #1 = Organization/Project | #2 = Location/Tech Stack
+% #3 = Role/Subtitle        | #4 = Date Range
+\newcommand{\cvEntry}[4]{
+  \vspace{3.5pt}
+  \textbf{#1} \hfill #2 \\
+  \textit{#3} \hfill \textit{#4}
+}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE \textbf{Austin Kane}} \\[4pt]
+  Jakarta, Indonesia \textbar\
+  \href{mailto:austinkane.work@gmail.com}{austinkane.work@gmail.com} \textbar\
+  \href{https://austinkane.dev}{austinkane.dev} \textbar\
+  \href{https://linkedin.com/in/tinnne}{linkedin.com/in/tinnne} \textbar\
+  \href{https://github.com/tinnne}{github.com/tinnne}
+\end{center}
+
+\section{Profile}
+\vspace{3pt}
+Data Science undergraduate at Bina Nusantara (BINUS) University (GPA 3.81/4.00) and Data Analytics \& Development (IT DAD) intern at PT BCA Finance, focusing on machine learning engineering, end-to-end data pipelines, and production-ready data platforms. Currently writing an undergraduate thesis on text-classification performance prediction from data-complexity and separability meta-metrics, and building a self-hosted Apache Iceberg lakehouse. Comfortable across the stack: Python and SQL, classical and deep learning, Power BI and data warehousing, and Linux-based infrastructure.
+
+\section{Education}
+\cvEntry{Bina Nusantara (BINUS) University}{Jakarta, Indonesia}{Bachelor of Science in Data Science (GPA: 3.81/4.00)}{Expected 2027}
+\begin{itemize}
+  \item HRD Manager, Bina Nusantara Computer Club (BNCC); Member, Data Science Club (DSC).
+  \item Relevant Coursework: Artificial Intelligence, Machine Learning, Deep Learning, Text Mining, Prescriptive Data Science, and Data Security.
+  \item Thesis: Text-Classification Performance Predictor Based on Data-Complexity and Separability Meta-Metrics (in progress).
+\end{itemize}
+
+\cvEntry{SMAK IPEKA Grand Wisata}{Bekasi, Indonesia}{Natural Science and Mathematics (Score: 97/100)}{June 2023}
+\begin{itemize}
+  \item Participant, National Science Olympiad in Chemistry (OSN), Indonesia 2021.
+  \item Committee, Yearbook Production; Committee, ArtSteps (Art Exhibition).
+\end{itemize}
+
+\section{Experience}
+\cvEntry{PT BCA Finance}{Jakarta, Indonesia}{Data Analytics \& Development (IT DAD) Intern}{Feb 2026 -- Jan 2027}
+\begin{itemize}
+  \item Engineered automated web scraping and ingestion pipelines across Instagram, Google Maps reviews, and Google Play Store to track real-time public sentiment toward BCA Finance.
+  \item Optimized an automated vehicle-name matching pipeline by replacing per-record LLM calls with vectorized Pandas and Polars operations, lifting throughput from 2 seconds/record to 300 records/sec (600x speedup) while eliminating per-record API inference costs.
+  \item Built multiple internal Power BI dashboards and a reusable design system standardizing all new dashboard designs.
+  \item Architected the migration from flat reporting tables to star schemas across the data warehouse and Power BI, adding monitoring tables for data-freshness tracking and failed-job alerting.
+  \item Piloted enterprise data governance, lineage tracking, master semantic models, time intelligence, and REST embedding with row-level security.
+  \item Proposed a unified data warehouse and Apache Airflow orchestration to reduce manual processing time (pending adoption).
+\end{itemize}
+
+\section{Projects}
+\cvEntry{Text-Classification Performance Predictor Based on Data-Complexity and Separability Meta-Metrics}{Python, PyTorch, scikit-learn}{Undergraduate Thesis (Writing Stage)}{Jan 2026 -- Present}
+\begin{itemize}
+  \item Developing a meta-learning predictor that estimates text-classification performance before training using dataset complexity and separability metrics (Pointwise V-Information, Proxy A-Distance, Data Complexity Measures, PYMFE suites).
+  \item Engineered an end-to-end Python evaluation pipeline benchmarking Linear SVM, Random Forest, XGBoost, and BiLSTM classifiers across 15 text datasets.
+\end{itemize}
+
+\cvEntry{Lakehouse Atelier}{Python, PostgreSQL, MinIO, Apache Iceberg, DuckDB}{Personal Data \& ML Platform (Active Build)}{Ongoing}
+\begin{itemize}
+  \item Architected a local lakehouse stack integrating PostgreSQL, MinIO, Apache Iceberg (via Lakekeeper), and DuckDB.
+  \item Built a synthetic event pipeline with dbt-duckdb medallion models; an ETA prediction service via FastAPI is planned next.
+\end{itemize}
+
+\cvEntry{Self-Hosted Homelab Infrastructure}{Proxmox VE, Linux, Docker, Tailscale}{Personal Infrastructure}{Oct 2026 -- Present}
+\begin{itemize}
+  \item Administered a virtualized Proxmox VE server running isolated Linux VMs and LXC containers with Uptime Kuma monitoring, Cloudflare DNS routing, and a private Tailscale subnet router.
+\end{itemize}
+
+\cvEntry{Keluhan-Istri-Sentiment-Analysis}{Python, scikit-learn, PyTorch, XGBoost, Optuna}{Multiclass Sentiment Classification}{2025}
+\begin{itemize}
+  \item Built a multi-class sentiment classifier for informal Indonesian complaint texts (~3k labeled rows) with custom preprocessing: slang normalization, Indonesian stopwords, emoji/URL removal, and TF-IDF n-gram features.
+  \item TF-IDF + XGBoost (GridSearchCV-tuned) achieved macro F1 0.84, macro precision 0.91, and accuracy 0.90 on the test set, versus macro F1 0.61 for a PyTorch ANN tuned with Optuna.
+\end{itemize}
+
+\cvEntry{Play-Store-Ratings-Prediction}{Python, TensorFlow, PyTorch, gensim, transformers}{NLP \& Machine Learning Project}{2025}
+\begin{itemize}
+  \item Built an end-to-end pipeline predicting Google Play Store review star ratings (1--5) from review text: scraping via google-play-scraper, cleaning, EDA, text representation, and model evaluation.
+  \item Compared TF-IDF, Word2Vec, and BERT contextual embeddings and trained baseline, fine-tuned, and class-balanced models in TensorFlow and PyTorch environments.
+\end{itemize}
+
+\cvEntry{Prediction-of-FOMC-Speech-Effect-on-Market}{Python, BeautifulSoup, FinBERT, TF-IDF, XGBoost}{Financial NLP Project}{2025}
+\begin{itemize}
+  \item Scraped FOMC minutes, press conferences, and speeches from the Federal Reserve website plus S\&P market data; built a labeling and modeling pipeline to study how Fed language affects stock prices.
+  \item Modeled the labeled texts with FinBERT and TF-IDF + XGBoost to predict price direction and surface keywords with strong market effects.
+\end{itemize}
+
+\cvEntry{Disaster-Image-Classification}{Python, Deep Learning}{Computer Vision Project}{2025}
+\begin{itemize}
+  \item Classified disaster-scene images (flood, fire, earthquake) using deep-learning visual models.
+\end{itemize}
+
+\cvEntry{Fetal-Data-Auto-Encoder}{Python, TensorFlow/Keras, Autoencoders}{Unsupervised Representation Learning}{2025}
+\begin{itemize}
+  \item Trained autoencoder and encoder architectures to extract compressed representations from fetal health data, exporting the trained encoder and decoder models.
+\end{itemize}
+
+\cvEntry{Diamond-Price-Recommendation}{Python, XGBoost}{Regression \& Pricing Model}{2025}
+\begin{itemize}
+  \item Estimated diamond fair value from carat, cut, color, clarity, and dimension features using an XGBoost model with ordinal-encoded categorical inputs.
+\end{itemize}
+
+\cvEntry{Hotel-Booking-Status-Prediction}{Python, Streamlit}{ML Classification Project}{2025}
+\begin{itemize}
+  \item Forecasted hotel booking outcomes (cancelled vs confirmed) with ML classification and deployed the model as a public Streamlit app.
+\end{itemize}
+
+\cvEntry{Tweet-Sentiment-Analysis}{Python, BERT}{Sentiment Analysis Project}{2025}
+\begin{itemize}
+  \item Explored tweet sentiment end to end: EDA, text cleaning, BERT-based feature experiments, and baseline to tuned model iterations.
+\end{itemize}
+
+\cvEntry{BINUS-LogBook-Uploader}{JavaScript, Firefox WebExtensions}{Browser Automation Tool}{2026}
+\begin{itemize}
+  \item Built a Firefox extension that uploads BINUS Enrichment LogBook data from CSV files, automating a repetitive manual workflow.
+\end{itemize}
+
+\cvEntry{Study-Ground}{Python, ruff, pre-commit}{Personal Learning Monorepo}{Ongoing}
+\begin{itemize}
+  \item Maintains a centralized MIT-licensed learning monorepo spanning machine learning engineering, data analysis, data engineering, experimentation and causal inference, MLOps, and BI, with automated linting and formatting.
+\end{itemize}
+
+\section{Leadership \& Activities}
+\cvEntry{Bina Nusantara Computer Club (BNCC)}{Jakarta, Indonesia}{Human Resources Development Manager}{Oct 2024 -- Sep 2025}
+\begin{itemize}
+  \item Managed HRD operations for 100+ staff and 200+ activists, covering recruitment, training, and talent development.
+  \item Led 4 HRD staff and 14 HRD activists to deliver 20+ internal events, including soft/hard skill trainings, motivation sessions, and team bonding.
+  \item Improved HRD workflows by redesigning templates and introducing new internal systems, increasing productivity and ease of use across BNCC operations.
+  \item Analyzed attendance, engagement, and training feedback data in Google Sheets/Excel to identify at-risk members, support retention efforts, and evaluate program effectiveness.
+  \item Fostered engagement and motivation through mentoring and internal development initiatives; contributed as MC and trainer for several BNCC events.
+\end{itemize}
+
+\cvEntry{BNCC CSR 2024}{Jakarta, Indonesia}{Design and Documentation Vice Coordinator}{Jun 2024 -- Oct 2024}
+\begin{itemize}
+  \item Led the BNCC CSR design team in producing visual materials for BNCC CSR.
+  \item Ensured timely delivery of designs for social campaigns, event promotions, and post-event reports.
+  \item Documented the event through photography and video coverage, delivering assets for internal and external publication.
+\end{itemize}
+
+\section{Certifications}
+\vspace{3pt}
+\begin{itemize}
+  \item Kumon Mathematics Completer
+  \item Kumon English Completer
+\end{itemize}
+
+\section{Technical Skills}
+\vspace{3pt}
+\textbf{Programming \& Querying:} Python, SQL (PostgreSQL, DuckDB), R \\
+\textbf{Machine Learning \& Data:} PyTorch, scikit-learn, XGBoost, LightGBM, Pandas, Polars \\
+\textbf{Data Platforms \& BI:} Apache Iceberg, dbt, MinIO, Power BI, Looker Studio \\
+\textbf{Engineering \& CI/CD:} Docker, FastAPI, Git, GitHub Actions, Pre-Commit Hooks, Linux \\
+\textbf{Languages:} Indonesian (Native), English (Professional)
+
+\end{document}
