@@ -1,8 +1,9 @@
 <div class="center">
 
 **Austin Kane**  
-Jakarta, Indonesia  <austinkane.work@gmail.com>
- [austinkane.dev](https://austinkane.dev)
+Jakarta, Indonesia  [+62 851-9933-3321](tel:+6285199333321)
+ <austinkane.work@gmail.com>  
+[austinkane.dev](https://austinkane.dev)
  [linkedin.com/in/tinnne](https://linkedin.com/in/tinnne)
  [github.com/tinnne](https://github.com/tinnne)
 
@@ -69,7 +70,7 @@ DuckDB
 - Architected a local lakehouse stack integrating PostgreSQL, MinIO,
   Apache Iceberg (via Lakekeeper), and DuckDB; built a synthetic event
   pipeline with dbt-duckdb medallion models; an ETA prediction service
-  via FastAPI is planned next.
+  via FastAPI is next.
 
 **Self-Hosted Homelab Infrastructure** Proxmox VE, Linux, Docker,
 Tailscale  
